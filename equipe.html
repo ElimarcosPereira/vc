@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Equipe - Manifestações Orais do HIV</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="midia.css">
+
+    <link rel="icon" href="https://images.vexels.com/media/users/3/152018/isolated/lists/c728796e46fb111cce09ffd324a40949-icone-de-dente-colorido.png" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Manifestações Orais do HIV</div>
+
+            <button onclick="clickmenu()" id="bur" class="material-symbols-outlined" aria-label="Abrir menu de navegação">
+                menu
+            </button>
+
+            <menu id="itens">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="imunologia.html">Imunologia</a></li>
+                    <li><a href="manifestacoes.html">Manifestações</a></li>
+                    <li><a href="mitos e verdades.html">Mitos/Verdades</a></li>
+                    <li><a href="implicacoes.html">Implicações</a></li>
+                    <li><a href="ajuda.html">Apoio</a></li>
+                    <li><a href="equipe.html" class="active">Equipe</a></li>
+                    <li><a href="referencias.html">Recursos</a></li>
+                </ul>
+            </menu>
+        </nav>
+    </header>
+
+    <main>
+        <section id="equipe" class="container section-dark">
+            <h2 class="white-text">Nossa Equipe</h2>
+            <p class="subtitle white-text team-intro">
+                Este trabalho foi desenvolvido como parte da avaliação A3 da unidade curricular de Integração Clínico-Patológica na instituição AGES.
+            </p>
+            
+            <p class="subtitle white-text team-intro" style="margin-top: -0.5rem; margin-bottom: 3rem;">
+                Nosso compromisso é com a ciência, a ética e a redução do estigma. Acreditamos que informação de qualidade é uma das ferramentas mais importantes na promoção da saúde.
+            </p>
+
+            <div class="team-grid">
+                <div class="team-member">
+                    <div class="avatar">Foto</div>
+                    <h4>Samira</h4>
+                </div>
+
+                <div class="team-member">
+                    <div class="avatar">Foto</div>
+                    <h4>Sara</h4>
+                </div>
+
+                <div class="team-member">
+                    <div class="avatar">Foto</div>
+                    <h4>Ramila</h4>
+                </div>
+
+                <div class="team-member">
+                    <div class="avatar">Foto</div>
+                    <h4>Luna</h4>
+                </div>
+
+                <div class="team-member">
+                    <div class="avatar">Foto</div>
+                    <h4>Clara</h4>
+                </div>
+
+                <div class="team-member">
+                    <div class="avatar">Foto</div>
+                    <h4>Katielly</h4>
+                </div>
+
+                <div class="team-member">
+                    <div class="avatar">Foto</div>
+                    <h4>Elimarcos</h4>
+                </div>
+
+                <div class="team-member">
+                    <div class="avatar">Foto</div>
+                    <h4>Davi</h4>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 &mdash; Trabalho acadêmico sobre Manifestações Orais do HIV.</p>
+        <p><a href="referencias.html">Recursos e Referências</a></p>
+    </footer>
+
+    <script>
+        function clickmenu() {
+            const itens = document.getElementById('itens');
+            if (itens.style.display === 'block') {
+                itens.style.display = 'none';
+            } else {
+                itens.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

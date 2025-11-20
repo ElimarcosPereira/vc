@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ajuda e Apoio - Manifestações Orais do HIV</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="midia.css">
+
+    <link rel="icon" href="https://images.vexels.com/media/users/3/152018/isolated/lists/c728796e46fb111cce09ffd324a40949-icone-de-dente-colorido.png" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Manifestações Orais do HIV</div>
+
+            <button onclick="clickmenu()" id="bur" class="material-symbols-outlined" aria-label="Abrir menu de navegação">
+                menu
+            </button>
+
+            <menu id="itens">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="imunologia.html">Imunologia</a></li>
+                    <li><a href="manifestacoes.html">Manifestações</a></li>
+                    <li><a href="mitos e verdades.html">Mitos/Verdades</a></li>
+                    <li><a href="implicacoes.html">Implicações</a></li>
+                    <li><a href="ajuda.html" class="active">Apoio</a></li>
+                    <li><a href="equipe.html">Equipe</a></li>
+                    <li><a href="referencias.html">Recursos</a></li>
+                </ul>
+            </menu>
+        </nav>
+    </header>
+
+    <main>
+        <section id="ajuda" class="container">
+            <h2>Ajuda e Apoio: Onde Buscar</h2>
+            <p class="subtitle">
+                Canais gratuitos, sigilosos e seguros para prevenção, testagem e tratamento no Brasil.
+            </p>
+
+            <div class="card-disque-136">
+                <div class="card-content-disque">
+                    <h3>Disque Saúde: 136</h3>
+                    <p>
+                        Principal canal telefônico do Ministério da Saúde. A ligação é gratuita e sigilosa. 
+                        Oferece informações sobre HIV, outras ISTs, locais de testagem, tratamento e direitos das pessoas vivendo com HIV.
+                    </p>
+                </div>
+            </div>
+
+            <h3 style="margin-top: 3rem;">Prevenção: conheça as ferramentas</h3>
+            <ul>
+                <li><strong>PrEP (Profilaxia Pré-Exposição):</strong> Medicamento tomado diariamente por pessoas soronegativas em situação de maior vulnerabilidade, para prevenir a infecção pelo HIV. Disponível gratuitamente pelo SUS para populações prioritárias.</li>
+                <li><strong>PEP (Profilaxia Pós-Exposição):</strong> Uso de medicamentos antirretrovirais por até 28 dias após uma situação de risco (como relação sexual desprotegida ou acidente ocupacional). Deve ser iniciada em até 72 horas, preferencialmente o quanto antes.</li>
+                <li><strong>Preservativo:</strong> Método simples, acessível e eficaz para prevenir o HIV e outras ISTs, quando utilizado corretamente em todas as relações sexuais.</li>
+            </ul>
+
+            <h3 style="margin-top: 2rem;">Testagem e diagnóstico</h3>
+            <p>Conhecer o status sorológico é o primeiro passo para o cuidado em saúde:</p>
+            <ul>
+                <li><strong>Centros de Testagem e Aconselhamento (CTA):</strong> Unidades que oferecem testagem rápida e gratuita, com sigilo garantido e apoio de equipe multiprofissional.</li>
+                <li><strong>Unidades Básicas de Saúde:</strong> Postos de saúde também realizam testagens, acolhimento e encaminhamento para os serviços especializados.</li>
+            </ul>
+
+            <h3 style="margin-top: 2rem;">Já tenho o diagnóstico, e agora?</h3>
+            <p>O tratamento é um direito garantido e transforma a vida da pessoa vivendo com HIV:</p>
+            <ul>
+                <li><strong>Sistema Único de Saúde (SUS):</strong> O Brasil oferece acompanhamento clínico e medicamentos antirretrovirais de forma universal e gratuita. A adesão à TARV é fundamental para alcançar e manter a carga viral indetectável.</li>
+                <li><strong>ONGs e grupos de apoio:</strong> Diversas organizações da sociedade civil oferecem suporte psicológico, social e jurídico. O convívio com pares é importante para o enfrentamento do estigma e fortalecimento da autoestima.</li>
+            </ul>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 &mdash; Trabalho acadêmico sobre Manifestações Orais do HIV.</p>
+        <p><a href="referencias.html">Recursos e Referências</a></p>
+    </footer>
+
+    <script>
+        function clickmenu() {
+            const itens = document.getElementById('itens');
+            if (itens.style.display === 'block') {
+                itens.style.display = 'none';
+            } else {
+                itens.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

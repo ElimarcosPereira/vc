@@ -1,0 +1,613 @@
+/* CSS para o site "Manifestações Orais do HIV"
+   Design moderno, acadêmico e responsivo
+*/
+
+/* 1. VARIÁVEIS GLOBAIS (Cores e Fontes) */
+:root {
+    --azul-escuro: #0a2e4c;
+    --azul-escuro-soft: #123a5c;
+    --verde-destaque: #00897B;
+    --verde-hover: #006a5f;
+    --branco: #FFFFFF;
+    --cinza-claro: #f4f7f6;
+    --cinza-texto: #555;
+    --cinza-borda: #e0e0e0;
+    --sombra-suave: 0 4px 12px rgba(0, 0, 0, 0.08);
+
+    --fonte-titulo: 'Montserrat', sans-serif;
+    --fonte-corpo: 'Roboto', sans-serif;
+}
+
+/* 2. RESET BÁSICO E ESTILOS GLOBAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-corpo);
+    color: var(--cinza-texto);
+    background-color: var(--branco);
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* TIPOGRAFIA */
+h1, h2, h3, h4 {
+    font-family: var(--fonte-titulo);
+    color: var(--azul-escuro);
+    margin-bottom: 1rem;
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 2.8rem;
+}
+
+h2 {
+    font-size: 2.3rem;
+    text-align: center;
+    margin-bottom: 2.5rem;
+}
+
+h3 {
+    font-size: 1.6rem;
+}
+
+p {
+    margin-bottom: 1rem;
+    font-size: 1rem;
+}
+
+ul {
+    list-style: disc;
+    margin-left: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+a {
+    color: var(--verde-destaque);
+}
+
+a:hover {
+    color: var(--verde-hover);
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 4rem auto;
+    padding: 2rem 0;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 1.05rem;
+    margin-top: -1rem;
+    margin-bottom: 2.5rem;
+    color: var(--cinza-texto);
+}
+
+.white-text {
+    color: var(--branco) !important;
+}
+
+/* 3. HEADER E NAVEGAÇÃO */
+header {
+    background-color: var(--branco);
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0.8rem 1.5rem;
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: var(--verde-destaque);
+}
+
+/* Menu padrão (desktop) */
+nav ul {
+    list-style: none;
+    display: flex;
+    margin-left: 0;
+    gap: 1.2rem;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: var(--azul-escuro);
+    font-weight: 500;
+    padding: 0.35rem 0.6rem;
+    border-radius: 4px;
+    transition: background-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
+}
+
+nav ul li a:hover {
+    background-color: var(--cinza-claro);
+    color: var(--verde-destaque);
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+nav ul li a.active {
+    background-color: var(--verde-destaque);
+    color: var(--branco);
+}
+
+/* Botão do menu (mobile) */
+#bur {
+    border-radius: 999px;
+    text-align: center;
+    background-color: var(--azul-escuro);
+    color: var(--branco);
+    padding: 0.4rem 0.9rem;
+    cursor: pointer;
+    border: none;
+    display: none; /* Desktop por padrão, mobile é liberado no midia.css */
+    transition: background-color 0.2s ease, color 0.2s ease, transform 0.1s ease;
+}
+
+#bur:hover {
+    background-color: var(--cinza-claro);
+    color: #000000;
+}
+
+/* Esconde o <menu> quando mobile (sobrescrito em midia.css para desktop) */
+menu {
+    display: none;
+}
+
+/* 4. SEÇÃO HERO (INÍCIO) */
+#hero {
+    position: relative;
+    background: url('https://unig.br/wp-content/uploads/alunos-de-odontologia-da-unig-cuidando-de-paciente.webp') center/cover no-repeat;
+    color: var(--branco);
+    text-align: center;
+    padding: 7rem 2rem;
+    overflow: hidden;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(10, 46, 76, 0.85), rgba(0, 137, 123, 0.7));
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 720px;
+    margin: 0 auto;
+    animation: fadeUp 0.8s ease-out;
+}
+
+#hero h1 {
+    font-size: 3rem;
+    color: var(--branco);
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+#hero p {
+    font-size: 1.15rem;
+    margin-bottom: 2rem;
+    color: #f5f5f5;
+}
+
+.cta-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0.8rem;
+}
+
+.btn {
+    text-decoration: none;
+    padding: 0.85rem 1.9rem;
+    border-radius: 999px;
+    font-family: var(--fonte-titulo);
+    font-weight: 600;
+    transition: all 0.25s ease;
+    font-size: 0.95rem;
+    box-shadow: var(--sombra-suave);
+}
+
+.btn-primary {
+    background-color: var(--verde-destaque);
+    color: var(--branco);
+}
+
+.btn-primary:hover {
+    background-color: var(--verde-hover);
+    transform: translateY(-1px);
+}
+
+.btn-secondary {
+    background-color: transparent;
+    color: var(--branco);
+    border: 2px solid var(--branco);
+}
+
+.btn-secondary:hover {
+    background-color: var(--branco);
+    color: var(--azul-escuro);
+    transform: translateY(-1px);
+}
+
+/* 5. SEÇÕES DE FUNDO ESCURO E GERAL */
+.section-dark {
+    background: radial-gradient(circle at top, #1b3d61 0, #081e33 45%, #050c18 100%);
+    padding-bottom: 4rem;
+}
+
+.section-dark h2 {
+    color: var(--branco);
+}
+
+.content-text-block {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* Card em seção escura */
+.info-card-light {
+    background-color: var(--cinza-claro);
+    border-left: 5px solid var(--verde-destaque);
+    padding: 1.5rem;
+    border-radius: 6px;
+    box-shadow: var(--sombra-suave);
+    color: var(--cinza-texto);
+}
+
+.card-title {
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+}
+
+/* 6. MANIFESTAÇÕES ORAIS (#manifestacoes) */
+.manifest-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 2rem;
+    padding: 0 1rem;
+}
+
+.card-lesao-detalhe {
+    background-color: var(--branco);
+    border: 1px solid var(--cinza-borda);
+    border-radius: 12px;
+    box-shadow: var(--sombra-suave);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-image-lesao {
+    background-color: var(--cinza-claro);
+    height: 230px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: var(--cinza-texto);
+    font-style: italic;
+    font-family: var(--fonte-titulo);
+    overflow: hidden;
+}
+
+.card-image-lesao img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.card-content-lesao {
+    padding: 1.5rem;
+}
+
+.card-content-lesao h3 {
+    margin-top: 0;
+    color: var(--verde-destaque);
+}
+
+/* 7. IMPLICAÇÕES ODONTOLÓGICAS (#implicacoes) */
+.protocolo-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.5rem;
+    padding: 0 1rem;
+}
+
+.protocolo-item {
+    background-color: var(--branco);
+    padding: 1.6rem 1.4rem;
+    border-radius: 10px;
+    box-shadow: var(--sombra-suave);
+}
+
+.card-title-dark {
+    font-size: 1.15rem;
+    color: var(--verde-destaque);
+    margin-bottom: 0.5rem;
+}
+
+/* 8. AJUDA E APOIO (#ajuda) */
+.card-disque-136 {
+    max-width: 650px;
+    margin: 0 auto 3rem;
+    background-color: #e0f2f1;
+    border: 2px solid var(--verde-destaque);
+    border-radius: 10px;
+    padding: 2rem;
+    box-shadow: var(--sombra-suave);
+    text-align: center;
+}
+
+.card-content-disque h3 {
+    color: var(--azul-escuro);
+    font-size: 1.8rem;
+    margin-top: 0;
+}
+
+.card-content-disque p {
+    color: var(--cinza-texto);
+    margin-bottom: 0.5rem;
+}
+
+/* 9. EQUIPE (#equipe) */
+.team-intro {
+    font-size: 1.05rem;
+    color: var(--cinza-texto);
+    margin-top: -1.5rem;
+    margin-bottom: 2.5rem;
+    text-align: center;
+    padding: 0 1rem;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 1.5rem;
+    justify-content: center;
+    padding: 0 1rem;
+}
+
+.team-member {
+    background-color: var(--branco);
+    border: 1px solid var(--cinza-borda);
+    border-radius: 10px;
+    padding: 1.5rem 0.5rem;
+    text-align: center;
+    box-shadow: var(--sombra-suave);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.avatar {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #e0e0e0, #f5f5f5);
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 1rem;
+    color: var(--cinza-texto);
+    font-size: 0.9rem;
+    font-style: italic;
+    overflow: hidden;
+}
+
+.team-member h4 {
+    font-size: 1.1rem;
+    color: var(--verde-destaque);
+    margin: 0;
+}
+
+/* 10. RECURSOS E REFERÊNCIAS (#recursos) */
+.recursos-list {
+    list-style: disc;
+    max-width: 900px;
+    margin: 1rem auto;
+    padding: 0 1rem;
+}
+
+.recursos-list li {
+    margin-bottom: 0.5rem;
+    padding: 0.3rem 0;
+}
+
+.recursos-list strong {
+    color: var(--azul-escuro);
+}
+
+.references-list {
+    list-style: none;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+.references-list li {
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 1px dashed var(--cinza-borda);
+    font-size: 0.95rem;
+    color: var(--cinza-texto);
+}
+
+.references-list li:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+/* LINKS ÚTEIS */
+.links-uteis-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1.5rem;
+    max-width: 900px;
+    margin: 1rem auto 2rem;
+    padding: 0 1rem;
+}
+
+.link-card {
+    display: block;
+    text-decoration: none;
+    background-color: var(--cinza-claro);
+    border: 1px solid var(--cinza-borda);
+    border-left: 5px solid var(--verde-destaque);
+    border-radius: 6px;
+    padding: 1.5rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.link-card:hover {
+    background-color: #e5f5f4;
+    border-left-width: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.12);
+}
+
+.link-card h4 {
+    font-size: 1.2rem;
+    color: var(--azul-escuro);
+    margin-bottom: 0.3rem;
+    font-weight: 700;
+}
+
+.link-card p {
+    font-size: 0.9rem;
+    color: var(--cinza-texto);
+    margin: 0;
+}
+
+/* 11. MITOS E VERDADES */
+.myth-truth-card {
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: var(--sombra-suave);
+}
+
+.myth-truth-card h3 {
+    margin-top: 0;
+    font-size: 1.4rem;
+    font-family: var(--fonte-titulo);
+    padding-bottom: 5px;
+}
+
+/* Mitos */
+.myth-myth {
+    background-color: #fce4e4;
+    border-left: 5px solid #d32f2f;
+}
+
+.myth-myth h3 {
+    color: #b71c1c;
+}
+
+/* Verdades */
+.myth-truth {
+    background-color: #e8f5e9;
+    border-left: 5px solid #388e3c;
+}
+
+.myth-truth h3 {
+    color: #1b5e20;
+}
+
+/* 12. FOOTER (RODAPÉ) */
+footer {
+    background-color: var(--azul-escuro-soft);
+    color: var(--cinza-claro);
+    text-align: center;
+    padding: 2.2rem 1rem;
+    margin-top: 3rem;
+}
+
+footer p {
+    margin-bottom: 0.5rem;
+}
+
+footer a {
+    color: var(--branco);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* 13. ANIMAÇÕES */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* MEDIA QUERIES para telas menores (alguns ajustes finos) */
+@media (max-width: 768px) {
+    nav {
+        flex-direction: row;
+        align-items: center;
+    }
+
+    #hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .manifest-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .protocolo-grid, .team-grid {
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    }
+
+    .container {
+        margin: 3rem auto;
+        padding: 1.5rem 0;
+    }
+}
+
+@media (max-width: 480px) {
+    h2 {
+        font-size: 1.7rem;
+    }
+    h3 {
+        font-size: 1.2rem;
+    }
+}

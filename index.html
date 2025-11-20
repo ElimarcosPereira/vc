@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Início - Manifestações Orais do HIV</title>
+
+    <!-- Ícones e fontes -->
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Estilos -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="midia.css">
+
+    <link rel="icon" href="https://images.vexels.com/media/users/3/152018/isolated/lists/c728796e46fb111cce09ffd324a40949-icone-de-dente-colorido.png" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Manifestações Orais do HIV</div>
+
+            <button onclick="clickmenu()" id="bur" class="material-symbols-outlined" aria-label="Abrir menu de navegação">
+                menu
+            </button>
+
+            <menu id="itens">
+                <ul>
+                    <li><a href="index.html" class="active">Início</a></li>
+                    <li><a href="imunologia.html">Imunologia</a></li>
+                    <li><a href="manifestacoes.html">Manifestações</a></li>
+                    <li><a href="mitos e verdades.html">Mitos/Verdades</a></li>
+                    <li><a href="implicacoes.html">Implicações</a></li>
+                    <li><a href="ajuda.html">Apoio</a></li>
+                    <li><a href="equipe.html">Equipe</a></li>
+                    <li><a href="referencias.html">Recursos</a></li>
+                </ul>
+            </menu>
+        </nav>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <h1>Manifestações Orais do HIV</h1>
+                <p>Aspectos imunológicos e implicações odontológicas, com foco em diagnóstico precoce e cuidado humanizado.</p>
+                <div class="cta-buttons">
+                    <a href="manifestacoes.html" class="btn btn-primary">Ver Manifestações Orais</a>
+                    <a href="implicacoes.html" class="btn btn-secondary">Guia para o Cirurgião-Dentista</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="introducao" class="container">
+            <h2>A importância da cavidade oral</h2>
+            <p class="subtitle team-intro">
+                A boca é um espelho da saúde geral. Na infecção pelo HIV, ela é frequentemente um dos primeiros locais a sinalizar que o sistema imunológico está enfraquecido.
+            </p>
+            <p>
+                O cirurgião-dentista, ao realizar um exame minucioso da cavidade oral, pode identificar lesões que sugerem infecção pelo HIV ou que indicam a progressão da doença (AIDS). O reconhecimento precoce dessas manifestações é fundamental para garantir que o paciente inicie o tratamento o mais rápido possível.
+            </p>
+            
+            <h3>O conceito I = I (Indetectável = Intransmissível)</h3>
+            <p>
+                Um dos maiores avanços no tratamento do HIV é a Terapia Antirretroviral (TARV). Quando utilizada corretamente, a TARV reduz a carga viral no sangue a níveis indetectáveis. Isso significa que a pessoa vive de forma saudável e <strong>não transmite o vírus por via sexual</strong>, desde que mantenha a adesão ao tratamento e o acompanhamento médico.
+            </p>
+            <p>
+                Este conceito é vital para combater o estigma e promover o diagnóstico e o tratamento precoces. Abordamos mais sobre TARV, carga viral e CD4 na seção de <a href="imunologia.html">Imunologia</a>.
+            </p>
+            
+            <h3>O que você encontrará neste site?</h3>
+            <p>Este site é um guia acadêmico sobre o tema, oferecendo informações confiáveis e baseadas em ciência. Use o menu de navegação para explorar:</p>
+            <ul>
+                <li><strong>Imunologia:</strong> Como o vírus age no corpo e como o sistema imunológico responde.</li>
+                <li><strong>Manifestações:</strong> Descrições das principais lesões orais relacionadas ao HIV.</li>
+                <li><strong>Implicações:</strong> Orientações sobre o tratamento odontológico seguro e sem estigma.</li>
+                <li><strong>Mitos e Verdades:</strong> Esclarecimento de dúvidas comuns sobre HIV, AIDS e saúde oral.</li>
+                <li><strong>Ajuda:</strong> Canais oficiais de acolhimento, prevenção, testagem e tratamento.</li>
+            </ul>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 &mdash; Trabalho acadêmico sobre Manifestações Orais do HIV.</p>
+        <p><a href="referencias.html">Recursos e Referências</a></p>
+    </footer>
+
+    <script>
+        function clickmenu() {
+            const itens = document.getElementById('itens');
+            if (itens.style.display === 'block') {
+                itens.style.display = 'none';
+            } else {
+                itens.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

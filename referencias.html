@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos e Referências - Manifestações Orais do HIV</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="midia.css">
+
+    <link rel="icon" href="https://images.vexels.com/media/users/3/152018/isolated/lists/c728796e46fb111cce09ffd324a40949-icone-de-dente-colorido.png" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Manifestações Orais do HIV</div>
+
+            <button onclick="clickmenu()" id="bur" class="material-symbols-outlined" aria-label="Abrir menu de navegação">
+                menu
+            </button>
+
+            <menu id="itens">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="imunologia.html">Imunologia</a></li>
+                    <li><a href="manifestacoes.html">Manifestações</a></li>
+                    <li><a href="mitos e verdades.html">Mitos/Verdades</a></li>
+                    <li><a href="implicacoes.html">Implicações</a></li>
+                    <li><a href="ajuda.html">Apoio</a></li>
+                    <li><a href="equipe.html">Equipe</a></li>
+                    <li><a href="referencias.html" class="active">Recursos</a></li>
+                </ul>
+            </menu>
+        </nav>
+    </header>
+
+    <main>
+        <section id="recursos" class="container">
+            <h2>Recursos e Referências</h2>
+            <p class="subtitle">
+                Glossário, links úteis e principais fontes utilizadas neste trabalho. Use esses recursos para aprofundar seu conhecimento sobre HIV, AIDS e Odontologia.
+            </p>
+
+            <h3>Glossário</h3>
+            <p>Entenda os termos técnicos essenciais utilizados no site:</p>
+            <ul class="recursos-list">
+                <li><strong>HIV:</strong> Vírus da Imunodeficiência Humana.</li>
+                <li><strong>AIDS:</strong> Síndrome da Imunodeficiência Adquirida. Estágio avançado da infecção pelo HIV, caracterizado por profunda imunossupressão (CD4 &lt; 200 células/mm³ e/ou doenças definidoras).</li>
+                <li><strong>CD4 (Linfócito T CD4+):</strong> Célula do sistema imunológico alvo do HIV. É um dos principais indicadores da competência imunológica.</li>
+                <li><strong>Carga viral:</strong> Quantidade de vírus presente no sangue. O objetivo da TARV é mantê-la indetectável.</li>
+                <li><strong>TARV:</strong> Terapia Antirretroviral. Combinação de medicamentos que impede a multiplicação do HIV e preserva o sistema imunológico.</li>
+                <li><strong>I = I (Indetectável = Intransmissível):</strong> Evidência científica de que pessoas com carga viral indetectável, em uso regular da TARV, não transmitem o HIV por via sexual.</li>
+                <li><strong>Doença oportunista:</strong> Infecção que se aproveita de um sistema imunológico enfraquecido.</li>
+            </ul>
+
+            <h3 style="margin-top: 2rem;">Links úteis</h3>
+            <div class="links-uteis-grid">
+                <a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/h/hiv-aids" target="_blank" class="link-card">
+                    <h4>Ministério da Saúde &mdash; HIV/AIDS</h4>
+                    <p>Portal oficial com diretrizes, notícias e protocolos nacionais sobre o cuidado em HIV/AIDS.</p>
+                </a>
+                
+                <a href="https://unaids.org.br/" target="_blank" class="link-card">
+                    <h4>UNAIDS Brasil</h4>
+                    <p>Informações globais e nacionais sobre a resposta à epidemia de HIV, com foco em direitos humanos e redução do estigma.</p>
+                </a>
+                
+                <a href="https://cfo.org.br/" target="_blank" class="link-card">
+                    <h4>Conselho Federal de Odontologia (CFO)</h4>
+                    <p>Diretrizes éticas, normativas e manuais de biossegurança relevantes para a prática odontológica.</p>
+                </a>
+            </div>
+            
+            <h3 style="margin-top: 2rem;">Referências bibliográficas</h3>
+            <p>Abaixo estão algumas das principais referências utilizadas na elaboração deste material:</p>
+            <ul class="references-list">
+                <li>NEVILLE, B. W. et al. <em>Patologia Oral e Maxilofacial</em>. 4. ed. Rio de Janeiro: Elsevier, 2016.</li>
+                <li>[Adicionar artigo 1 &mdash; Autor(es), Título, Periódico, Ano.]</li>
+                <li>[Adicionar artigo 2 &mdash; Autor(es), Título, Periódico, Ano.]</li>
+                <li>[Adicionar protocolo ou diretriz do Ministério da Saúde específico para HIV/AIDS.]</li>
+            </ul>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 &mdash; Trabalho acadêmico sobre Manifestações Orais do HIV.</p>
+        <p><a href="referencias.html">Recursos e Referências</a></p>
+    </footer>
+
+    <script>
+        function clickmenu() {
+            const itens = document.getElementById('itens');
+            if (itens.style.display === 'block') {
+                itens.style.display = 'none';
+            } else {
+                itens.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>

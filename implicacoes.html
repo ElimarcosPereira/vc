@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Implicações Odontológicas - Manifestações Orais do HIV</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:FILL@0..1" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="midia.css">
+
+    <link rel="icon" href="https://images.vexels.com/media/users/3/152018/isolated/lists/c728796e46fb111cce09ffd324a40949-icone-de-dente-colorido.png" type="image/x-icon">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Manifestações Orais do HIV</div>
+
+            <button onclick="clickmenu()" id="bur" class="material-symbols-outlined" aria-label="Abrir menu de navegação">
+                menu
+            </button>
+
+            <menu id="itens">
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="imunologia.html">Imunologia</a></li>
+                    <li><a href="manifestacoes.html">Manifestações</a></li>
+                    <li><a href="mitos e verdades.html">Mitos/Verdades</a></li>
+                    <li><a href="implicacoes.html" class="active">Implicações</a></li>
+                    <li><a href="ajuda.html">Apoio</a></li>
+                    <li><a href="equipe.html">Equipe</a></li>
+                    <li><a href="referencias.html">Recursos</a></li>
+                </ul>
+            </menu>
+        </nav>
+    </header>
+
+    <main>
+        <section id="implicacoes" class="container section-dark">
+            <h2 class="white-text">Implicações Odontológicas: Guia para o Profissional</h2>
+            <p class="subtitle white-text">O papel do cirurgião-dentista é clínico, ético e social, integrando diagnóstico, manejo e acolhimento.</p>
+
+            <div class="protocolo-grid">
+                <div class="protocolo-item">
+                    <h4 class="card-title-dark">1. Diagnóstico e encaminhamento</h4>
+                    <p>
+                        O cirurgião-dentista pode ser o primeiro profissional a suspeitar de imunossupressão ao identificar lesões sugestivas, como candidíase recorrente, leucoplasia pilosa oral ou doenças periodontais agressivas. 
+                        Diante desse quadro, é importante orientar o paciente sobre a necessidade de avaliação médica e testagem, sempre com postura ética, acolhedora e sem alarmismo.
+                    </p>
+                </div>
+
+                <div class="protocolo-item">
+                    <h4 class="card-title-dark">2. Manejo clínico das lesões</h4>
+                    <p>
+                        O tratamento das manifestações orais é responsabilidade do cirurgião-dentista: prescrição de antifúngicos tópicos ou sistêmicos para candidíase, terapias periodontais intensivas para GUN/PUN e, nos casos de lesões suspeitas de neoplasia (como sarcoma de Kaposi), encaminhamento para biópsia e equipe multiprofissional.
+                    </p>
+                </div>
+
+                <div class="protocolo-item">
+                    <h4 class="card-title-dark">3. Atenção aos efeitos da TARV</h4>
+                    <p>
+                        A TARV reduz drasticamente a ocorrência de doenças oportunistas, mas alguns pacientes podem apresentar <strong>xerostomia (boca seca)</strong> ou alteração de paladar associada ao uso de medicamentos. 
+                        A baixa salivação aumenta o risco de cárie e doença periodontal, exigindo orientações específicas sobre higiene bucal, dieta, uso de saliva artificial e monitoramento frequente.
+                    </p>
+                </div>
+
+                <div class="protocolo-item">
+                    <h4 class="card-title-dark">4. Fator imunológico e procedimentos invasivos</h4>
+                    <p>
+                        Pacientes com contagem de CD4 muito baixa (< 200 células/mm³) e alta carga viral podem ter maior risco de infecções pós-operatórias. 
+                        Para procedimentos invasivos, como extrações múltiplas ou cirurgias extensas, é recomendável contato com o médico assistente para avaliar necessidade de profilaxia antibiótica ou ajustes na conduta. 
+                        Já tratamentos eletivos (profilaxias, restaurações) são, em geral, seguros quando se respeitam as precauções padrão.
+                    </p>
+                </div>
+            </div>
+            
+            <h3 class="white-text" style="padding-top: 2rem;">Biossegurança e ética: atendimento seguro e sem estigma</h3>
+
+            <div id="im">
+                <p class="team-intro white-text">
+                    As <strong>precauções padrão</strong> (uso de EPIs, barreiras, esterilização adequada e descarte correto de materiais perfurocortantes) devem ser aplicadas em <strong>todos</strong> os pacientes, independentemente do status sorológico. 
+                    Não é necessário um “protocolo especial” para pessoas vivendo com HIV, desde que as normas de biossegurança sejam seguidas.
+                </p>
+                <p class="team-intro white-text">
+                    <strong>Discriminação é ilegal, antiética e anti-científica.</strong> O cirurgião-dentista tem o dever de oferecer atendimento humanizado, respeitoso e baseado em evidências. 
+                    O conceito I = I reforça que, sob tratamento eficaz, o risco de transmissão sexual é nulo, o que ajuda a desconstruir medos e preconceitos desnecessários dentro do consultório.
+                </p>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 &mdash; Trabalho acadêmico sobre Manifestações Orais do HIV.</p>
+        <p><a href="referencias.html">Recursos e Referências</a></p>
+    </footer>
+
+    <script>
+        function clickmenu() {
+            const itens = document.getElementById('itens');
+            if (itens.style.display === 'block') {
+                itens.style.display = 'none';
+            } else {
+                itens.style.display = 'block';
+            }
+        }
+    </script>
+</body>
+</html>
